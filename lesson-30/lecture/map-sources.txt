@@ -1,0 +1,15 @@
+Карта природных зон мира — урок 30 (страница 01)
+
+Картографическая основа: RESOLVE Biodiversity and Wildlife Solutions,
+RESOLVE Ecoregions 2017, CC BY 4.0.
+https://ecoregions2017.appspot.com/
+https://creativecommons.org/licenses/by/4.0/
+
+Научная публикация: Dinerstein, E., Olson, D., Joshi, A., et al. (2017).
+An Ecoregion-Based Approach to Protecting Half the Terrestrial Realm.
+BioScience, 67(6), 534–545. https://doi.org/10.1093/biosci/bix014
+
+Данные полигонов: https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Resolve_Ecoregions/FeatureServer/0
+
+Изменения: границы экорайонов обобщены для обзорной карты; биомы сгруппированы по учебным категориям, арктические пустыни и ледниковые покровы выделены отдельно; изменены цветовая схема, легенда, оформление, добавлены экватор и подписи океанов.
+На карте отражены преобладающие природные биомы, а не современное фактическое землепользование. Границы природных зон условны.
